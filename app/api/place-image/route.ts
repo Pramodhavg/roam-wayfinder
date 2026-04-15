@@ -15,8 +15,8 @@ export async function GET(request: Request) {
   const cleanQuery = rawQuery.replace(/^(Breakfast at|Lunch at|Dinner at|Visit to|Explore|Tour of|Shopping at|Walk around)\s+/i, '').trim();
 
   // 🚨 PASTE BOTH OF YOUR KEYS HERE 🚨
-  const GOOGLE_API_KEY = 'AIzaSyAB2lFGqcH9vZP2QweZs7aHbtPEg6_TQo0';
-  const UNSPLASH_ACCESS_KEY = 'X549IHEjWHFVP1a-Gf7l7hdnRz0pFqvjR5D0SP5b9Zs';
+const GOOGLE_API_KEY = process.env.GOOGLE_API_KEY;
+const UNSPLASH_ACCESS_KEY = process.env.UNSPLASH_ACCESS_KEY;
 
   try {
     // ==========================================
